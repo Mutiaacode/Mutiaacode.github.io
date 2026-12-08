@@ -273,6 +273,22 @@
   .btn-full-float svg{width:20px; height:20px}
   .progress{position:fixed; top:0; left:0; height:5px; background:linear-gradient(90deg,var(--suji),var(--emas),var(--gula-terang)); z-index:60; width:0; transition:width .5s cubic-bezier(.2,.8,.25,1); border-radius:0 99px 99px 0}
 
+  /* ---------- LAYAR TINGGI / FULLSCREEN: konten terdistribusi vertikal seimbang ---------- */
+  /* Di jendela biasa komposisi tetap seperti semula; begitu viewport tinggi
+     (termasuk mode layar penuh 1080p) blok konten berlabuh di tengah vertikal,
+     tidak lagi menumpuk di atas dan menyisakan ruang kosong besar di bawah. */
+  @media (min-height:900px){
+    .slide{justify-content:center}
+    .cover{justify-content:center}
+    .cover .inner{margin-top:auto; margin-bottom:auto}
+    .cover .sub{margin-top:16px}
+    .cover-meta{margin-top:32px}
+    .cover .btn-mulai{margin-top:32px}
+  }
+  :fullscreen .slide{justify-content:center}
+  :fullscreen .cover{justify-content:center}
+  :fullscreen .cover .inner{margin-top:auto; margin-bottom:auto}
+
   @media (max-height:820px){
     .timeline{margin-top:14px}
     .tl-item{padding-bottom:11px}
@@ -386,13 +402,13 @@
       <aside class="peta-jambi" aria-label="Peta Provinsi Jambi">
         <p class="peta-label">Daerah Asal</p>
         <h3 class="peta-judul serif">Provinsi Jambi</h3>
-        <svg class="peta-svg" viewBox="0 0 320 250" role="img" aria-label="Ilustrasi peta Provinsi Jambi di pesisir timur Pulau Sumatera, dengan penanda Kota Jambi">
-          <path class="peta-garis" pathLength="1" d="M72 34 C96 24 128 30 156 24 C186 18 216 26 240 40 C256 52 262 70 256 92 C268 112 262 132 250 146 C262 166 254 190 238 204 C210 218 178 210 148 216 C118 222 88 216 66 198 C48 182 56 160 44 138 C34 116 52 100 44 78 C38 58 54 42 72 34 Z"/>
-          <path class="peta-sungai" pathLength="1" d="M52 152 C100 140 150 132 196 126 C224 122 244 128 258 118"/>
-          <circle class="peta-ring" cx="198" cy="124" r="6"/>
-          <circle class="peta-ring r2" cx="198" cy="124" r="6"/>
-          <circle class="peta-titik" cx="198" cy="124" r="6"/>
-          <g class="peta-teks"><text x="212" y="120">Jambi</text><text class="kecil" x="212" y="137">Kota Jambi · Batang Hari</text></g>
+        <svg class="peta-svg" viewBox="0 0 320 250" role="img" aria-label="Peta Provinsi Jambi di pesisir timur Pulau Sumatera sesuai batas wilayah sebenarnya, dengan Sungai Batang Hari dan penanda Kota Jambi">
+          <path class="peta-garis" pathLength="1" d="M304.0 116.6 L293.4 115.4 L291.6 122.6 L270.5 127.1 L251.8 123.7 L246.8 128.1 L227.8 132.5 L222.4 137.3 L220.2 160.0 L214.9 161.4 L213.3 174.4 L204.9 168.4 L196.5 157.4 L190.5 165.8 L194.7 172.8 L187.1 175.8 L165.7 172.2 L163.5 183.2 L158.3 192.0 L145.0 198.6 L141.0 204.4 L126.0 204.4 L120.6 200.2 L111.2 199.8 L108.8 205.6 L98.8 211.6 L96.0 210.8 L79.5 207.4 L63.1 190.8 L54.4 192.2 L53.8 184.2 L30.5 169.5 L30.7 158.8 L26.1 146.8 L17.0 136.1 L16.0 118.0 L24.3 121.2 L47.7 118.0 L53.5 109.1 L63.5 103.0 L66.5 97.4 L64.5 83.1 L75.3 78.3 L79.4 73.2 L75.5 58.2 L90.4 49.7 L108.0 55.6 L118.5 56.6 L131.6 66.7 L145.6 70.1 L153.0 66.4 L158.4 58.1 L168.8 50.7 L177.3 39.1 L187.3 38.4 L205.1 41.5 L217.1 40.2 L231.9 53.2 L248.0 61.0 L258.0 58.5 L280.5 65.9 L293.4 62.5 L297.1 71.2 L295.6 78.3 L300.3 88.2 L299.4 103.2 L304.0 116.6 Z"/>
+          <path class="peta-sungai" pathLength="1" d="M69.6 99.3 L129.4 104.4 L180.7 119.8 L228.3 112.1 L261.8 88.2 L291.7 72.8"/>
+          <circle class="peta-ring" cx="228" cy="112" r="6"/>
+          <circle class="peta-ring r2" cx="228" cy="112" r="6"/>
+          <circle class="peta-titik" cx="228" cy="112" r="6"/>
+          <g class="peta-teks"><text x="213" y="106" text-anchor="end">Jambi</text><text class="kecil" x="213" y="123" text-anchor="end">Kota Jambi · Batang Hari</text></g>
         </svg>
         <p class="peta-cap">Di pesisir timur Sumatera — tanah asal Padamaran.</p>
       </aside>
